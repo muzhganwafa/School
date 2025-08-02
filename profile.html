@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="profile.html">Student Profile</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Muzhgan's Profile</h2>
+    <img src="student.jpg" alt="Student Photo" width="150" />
+    <p>Name: Muzhgan</p>
+    <p>Age: 17</p>
+    <p>Grade: 11</p>
+    <p id="status">Status: Active</p>
+    <input type="text" id="statusInput" placeholder="Update Status" />
+    <button id="updateStatusBtn">Update Status</button>
+
+    <div>
+      <button id="showEmail">Show Email</button>
+      <button id="showPhone">Show Phone</button>
+      <button id="hideContact">Hide Contact Info</button>
+      <p id="contactInfo"></p>
+    </div>
+  </main>
+</body>
+</html>
